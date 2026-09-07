@@ -456,7 +456,7 @@
       <span class="nav-icon">🔬</span> Research
     </a>
     <a class="nav-item" data-tab="simulator" href="#simulator">
-      <span class="nav-icon">👻</span> Simulator
+      <span class="nav-icon">👻</span> Paper Trades
     </a>
     <a class="nav-item" data-tab="optionflow" href="#optionflow">
       <span class="nav-icon">⚡</span> OptionFlow
@@ -475,6 +475,32 @@
     <div class="logo-text">DEEP DIVE GUIDE</div>
     <div class="subtitle">Everything you need to master SignalForge</div>
     <p class="intro">This guide walks you through every screen, button, popup, and feature in the app. Use the navigation bar above to jump to any section. Each section includes step-by-step tutorials and tips to help you get the most out of SignalForge.</p>
+  </div>
+
+  <!-- ════════════════════════════════════════ -->
+  <!--  RECENTLY ADDED (v615 – v634)           -->
+  <!-- ════════════════════════════════════════ -->
+  <div class="section" id="recently-added" style="border-left:3px solid #ffc800; padding-left:16px; margin-bottom:32px; background:rgba(255,200,0,0.04); border-radius:8px; padding:18px 22px;">
+    <div class="section-header" style="margin-bottom:8px;">
+      <span class="section-icon">✨</span>
+      <span class="section-title" style="color:#ffc800;">RECENTLY ADDED (build v634 · Sept 2026)</span>
+    </div>
+    <p class="section-intro" style="margin-bottom:14px;">The last several builds brought a wave of new features focused on onboarding, price-action trading, and quality-of-life polish. Tap the version pill on the Home screen in the app for the full changelog.</p>
+    <ul style="line-height:1.7; color:#c8ccdc; font-size:15px; margin:0; padding-left:22px;">
+      <li><strong style="color:#ffc800;">Advanced Candles</strong> — 8 new patterns (Pin Bar, Inside Bar, Harami, Tweezer Top, Dragon Fly / Gravestone Doji) plus confluence scoring and actionable Setup cards with entry, target, stop, and R:R.</li>
+      <li><strong style="color:#ffc800;">Today's Setups card</strong> on Home &amp; Positions — high-quality candle setups across your portfolio and watchlist. Tap a row for a full Setup Detail sheet showing pattern date, OHLC, volume vs 20-bar average, support/resistance, ATR, and every confluence reason.</li>
+      <li><strong style="color:#ffc800;">Push notifications</strong> for high-confluence setups (≥ 70%), deduped per day, routed through the notification-taming gates.</li>
+      <li><strong style="color:#ffc800;">Candle Pattern Glossary</strong> — plain-English descriptions of all 20 patterns the app detects, with signal color and when-they-fire guidance.</li>
+      <li><strong style="color:#ffc800;">First-run onboarding</strong> — persona picker (Long-Term Investor / Swing Trader / Options Income) plus explicit tab-question step for Options, Paper Trades, and Advanced Candles.</li>
+      <li><strong style="color:#ffc800;">Simulator → Paper Trades</strong> rename across the app; new Show/Hide tab toggles for Options and Paper Trades in Settings.</li>
+      <li><strong style="color:#ffc800;">Bell notification log</strong> on Home with unread-count badge — every delivered alert scrollable across signal, options, indicator, paper-trade, and setup categories.</li>
+      <li><strong style="color:#ffc800;">Trading Channel bar</strong> collapses to a single pill; explicit “None” state and a help sheet explaining each channel's indicators + weights.</li>
+      <li><strong style="color:#ffc800;">Home layout</strong> — Position Value moved into the header row between DHC + SignalForge logos; gold POSITION VALUE label; Signal Suggestion moved to the top.</li>
+      <li><strong style="color:#ffc800;">Chart pinch-zoom &amp; pan</strong> on the Expanded chart; 1-minute and 5-minute intraday timeframes on Deep Dive.</li>
+      <li><strong style="color:#ffc800;">CSV Export</strong> — Positions + Watchlist to a Fidelity-compatible file for round-trip re-import.</li>
+      <li><strong style="color:#ffc800;">Unified “+” Add menu</strong> on Positions — New Stock / Option Trade / Paper Trade in one place.</li>
+      <li><strong style="color:#ffc800;">Standard iOS bottom tab bar</strong> (icons + labels) replaces the previous swipe-page navigation.</li>
+    </ul>
   </div>
 
   <!-- ════════════════════════════════════════ -->
@@ -1466,10 +1492,10 @@
       <span class="section-icon">👻</span>
       <span class="section-title">SIMULATOR (GHOST TRADES)</span>
     </div>
-    <p class="section-intro">Paper trade any strategy risk-free. The Ghost Trade Simulator lets you test your thesis, track performance, and build confidence before committing real capital. Every trade is tracked with full P&L, win rate, and equity curve analytics.</p>
+    <p class="section-intro">Paper trade any strategy risk-free. The Paper Trades feature lets you test your thesis, track performance, and build confidence before committing real capital. Every trade is tracked with full P&L, win rate, and equity curve analytics.</p>
 
     <div class="screenshot" id="ss-simulator-full" style="padding:0;border:none;background:none;">
-      <img src="screenshots/simulator-full.png" alt="Simulator screen full view with active trades" style="max-width:100%;border-radius:16px;display:block;margin:0 auto;box-shadow:0 8px 32px rgba(0,0,0,0.6);">
+      <img src="screenshots/simulator-full.png" alt="Paper Trades screen full view with active trades" style="max-width:100%;border-radius:16px;display:block;margin:0 auto;box-shadow:0 8px 32px rgba(0,0,0,0.6);">
     </div>
 
     <!-- Auto-Trade -->
@@ -1529,7 +1555,7 @@
           <tr><td class="label">Total / Closed Trades</td><td>Count of all positions opened / count of exited positions</td><td>Total includes active open positions. Closed is your completed track record. More closed trades = more statistical significance — 20+ closed trades gives you a meaningful read on your system's true edge.</td></tr>
         </tbody>
       </table>
-      <div class="tip green"><strong>Interpreting your stats together:</strong> A great system has Win Rate × Avg Winner &gt; (1 − Win Rate) × Avg Loser, Profit Factor above 1.5, Max Drawdown under 15%, and Sharpe above 1.0. Use the ghost simulator to find that combination before risking real capital.</div>
+      <div class="tip green"><strong>Interpreting your stats together:</strong> A great system has Win Rate × Avg Winner &gt; (1 − Win Rate) × Avg Loser, Profit Factor above 1.5, Max Drawdown under 15%, and Sharpe above 1.0. Use Paper Trades to find that combination before risking real capital.</div>
     </div>
 
     <!-- Active Trades -->
@@ -1864,7 +1890,7 @@
       <ul>
         <li><strong>Import Fidelity CSV</strong> — Import your Fidelity portfolio via CSV file. The importer maps positions and cost basis automatically.</li>
         <li><strong>Clear All Data</strong> — Red destructive button that removes ALL stocks, ghost trades, and option flow data. Requires confirmation. Use with caution.</li>
-        <li><strong>Reset Ghost Account</strong> — Resets only the simulator/ghost trade data, leaving your watchlist and OptionFlow intact.</li>
+        <li><strong>Reset Paper Trader</strong> — Resets only the Paper Trades data, leaving your watchlist and OptionFlow intact.</li>
         <li><strong>View Terms & Conditions</strong> — Opens a read-only view of the current T&C.</li>
       </ul>
       <div class="tip red">
